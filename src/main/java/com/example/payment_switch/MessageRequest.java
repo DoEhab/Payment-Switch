@@ -1,13 +1,15 @@
 import org.jpos.iso.ISOException;
 import org.jpos.iso.ISOMsg;
+import org.jpos.iso.ISOUtil;
 import org.jpos.iso.packager.GenericPackager;
 import java.io.InputStream;
 
-public class FirstMessage {
+
+public class MessageRequest {
     public static void main(String[] args) {
         try {
             // 1. Load the packager from the XML file
-            InputStream is = FirstMessage.class.getResourceAsStream("/packager.xml");
+            InputStream is = MessageRequest.class.getResourceAsStream("/packager.xml");
             GenericPackager packager = new GenericPackager(is);
 
             // 2. Create the message
