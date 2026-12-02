@@ -41,9 +41,9 @@
 			<scope>test</scope>
 		</dependency>
 		<dependency>
-    		<groupId>org.jpos</groupId>
-    		<artifactId>jpos</artifactId>
-    		<version>2.1.10</version>
+			<groupId>org.jpos</groupId>
+			<artifactId>jpos</artifactId>
+			<version>2.1.7</version>
 		</dependency>
 	</dependencies>
 
@@ -52,6 +52,10 @@
 			<plugin>
 				<groupId>org.springframework.boot</groupId>
 				<artifactId>spring-boot-maven-plugin</artifactId>
+            	<configuration>
+                <!-- If your class is in a package, you MUST include it here -->
+					<mainClass>com.example.payment_switch.PaymentSwitchApplication</mainClass>
+            	</configuration>
 			</plugin>
 		</plugins>
 	</build>
